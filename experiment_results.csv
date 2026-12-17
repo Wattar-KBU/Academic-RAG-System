@@ -1,0 +1,4 @@
+Configuration,Chunk Size,Top-K,Search Type,Total Chunks,Avg Chunk Chars,Index Time (s),Retrieval Hit Rate (%),Retrieval Latency (ms),E2E Response Time (s)
+Config A (Small + Sim),400,3,Similarity,70,336.5,7.37,100.0,51.75,0.4
+Config B (Balanced + MMR),800,4,MMR,38,679.1,2.52,100.0,63.48,0.37
+Config C (Large + MMR),1500,5,MMR,22,1175.6,1.51,83.3,54.89,0.38
